@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Отличите ли вы нейросеть? · Квиз · Уставъ</title>
+        <meta name="description" content="Восемь ситуаций из жизни. Где человек, где машина, а где мошенник?" />
+        <meta name="theme-color" content="#A4332D" />
+        <link rel="preload" href="./fonts/NAMU-1930.ttf" as="font" type="font/ttf" crossorigin />
+        <link rel="preload" href="./fonts/NAMU-1850.ttf" as="font" type="font/ttf" crossorigin />
+        <link rel="stylesheet" href="./stylesheets/ustav.css" />
+        <link rel="icon" type="image/svg+xml" href="./images/ustav/star.svg" />
+        <link rel="apple-touch-icon" href="./images/ustav/apple-touch-icon.png" />
+        <script>document.documentElement.classList.add('js')</script>
+    </head>
+    <body id="top">
+        <a class="skip" href="#main">К содержанию</a>
+
+        <header class="page-head">
+            <nav class="nav" aria-label="Основное меню">
+                <a class="nav__logo" href="./index.html" aria-label="Уставъ, на главную">
+                    <img class="star" src="./images/ustav/star.svg" width="48" height="48" alt="" />
+                    <span>Уставъ</span>
+                </a>
+                <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Меню</button>
+                <ul class="nav__links" id="nav-links">
+                    <li><a href="./index.html">Главная</a></li>
+                    <li><a href="./articles.html">Статьи</a></li>
+                    <li><a href="./glossary.html">Словарь</a></li>
+                    <li><a href="./index.html#quizzes" aria-current="page">Квизы</a></li>
+                    <li><a href="./about.html">Об&nbsp;Уставе</a></li>
+                </ul>
+            </nav>
+            <div class="page-head__grid">
+                <div class="page-head__text">
+                    <p class="page-head__kicker">Квиз · 8&nbsp;вопросов</p>
+                    <h1>Отличите&nbsp;ли вы нейросеть?</h1>
+                    <p class="page-head__lead">Восемь ситуаций из&nbsp;жизни. Где человек, где машина, а&nbsp;где мошенник?</p>
+                </div>
+                <figure class="page-head__picture">
+                    <span class="collage collage--navy"><img src="./images/ustav/card-voice.jpg" width="900" height="900" alt="Коллаж: красная фигура в плаще с глитч-эффектом" fetchpriority="high" /></span>
+                    <span class="hero__window"><img class="star" src="./images/ustav/star.svg" width="48" height="48" alt="" /></span>
+                </figure>
+            </div>
+        </header>
+
+        <main id="main">
+            <section class="quiz-page" aria-label="Квиз">
+                <div class="test" data-quiz>
+                    <div class="test__progress">
+                        <span>Вопрос <b data-quiz-step>1</b> из&nbsp;8</span>
+                        <span class="test__bar"><i data-quiz-bar></i></span>
+                    </div>
+                    <fieldset class="question">
+                        <legend class="question__title" tabindex="-1">Звонит «сын» с&nbsp;незнакомого номера и&nbsp;срочно просит денег. Что&nbsp;делать?</legend>
+                        <div class="question__options">
+                            <button class="option" type="button">Перевести, голос&nbsp;же его</button>
+                            <button class="option" type="button" data-correct>Положить трубку и&nbsp;перезвонить сыну</button>
+                            <button class="option" type="button">Спросить, сколько нужно</button>
+                        </div>
+                        <p class="question__note" hidden>Голос можно подделать за&nbsp;несколько секунд. Перезвоните сами по&nbsp;сохранённому номеру.</p>
+                    </fieldset>
+                    <fieldset class="question" hidden>
+                        <legend class="question__title" tabindex="-1">Чат-бот уверенно назвал адрес поликлиники. Можно идти?</legend>
+                        <div class="question__options">
+                            <button class="option" type="button">Да, он не&nbsp;ошибается</button>
+                            <button class="option" type="button" data-correct>Сначала проверить на&nbsp;официальном сайте</button>
+                            <button class="option" type="button">Да, если ответ длинный</button>
+                        </div>
+                        <p class="question__note" hidden>Нейросеть может выдумать адрес, телефон или&nbsp;цену. Проверяйте важное.</p>
+                    </fieldset>
+                    <fieldset class="question" hidden>
+                        <legend class="question__title" tabindex="-1">Видео, где известный врач рекламирует чудо-таблетки. Скорее всего…</legend>
+                        <div class="question__options">
+                            <button class="option" type="button">Это правда</button>
+                            <button class="option" type="button" data-correct>Это может быть дипфейк</button>
+                            <button class="option" type="button">Врачам можно верить всегда</button>
+                        </div>
+                        <p class="question__note" hidden>Лица и&nbsp;голоса знаменитостей часто подделывают для&nbsp;рекламы сомнительных товаров.</p>
+                    </fieldset>
+                    <fieldset class="question" hidden>
+                        <legend class="question__title" tabindex="-1">Что&nbsp;выдаёт сгенерированное фото человека?</legend>
+                        <div class="question__options">
+                            <button class="option" type="button" data-correct>Странные пальцы и&nbsp;надписи</button>
+                            <button class="option" type="button">Хорошее освещение</button>
+                            <button class="option" type="button">Улыбка</button>
+                        </div>
+                        <p class="question__note" hidden>Нейросети пока часто ошибаются в&nbsp;руках, зубах, украшениях и&nbsp;тексте на&nbsp;фоне.</p>
+                    </fieldset>
+                    <fieldset class="question" hidden>
+                        <legend class="question__title" tabindex="-1">«Сотрудник банка» просит код из&nbsp;СМС для&nbsp;защиты счёта. Это…</legend>
+                        <div class="question__options">
+                            <button class="option" type="button">Забота банка</button>
+                            <button class="option" type="button" data-correct>Мошенник</button>
+                            <button class="option" type="button">Обычная проверка</button>
+                        </div>
+                        <p class="question__note" hidden>Код из&nbsp;СМС не&nbsp;спрашивает никто, даже настоящий банк.</p>
+                    </fieldset>
+                    <fieldset class="question" hidden>
+                        <legend class="question__title" tabindex="-1">Можно&nbsp;ли попросить нейросеть объяснить квитанцию?</legend>
+                        <div class="question__options">
+                            <button class="option" type="button">Нет, это опасно</button>
+                            <button class="option" type="button" data-correct>Да, это удобный способ</button>
+                            <button class="option" type="button">Только за&nbsp;деньги</button>
+                        </div>
+                        <p class="question__note" hidden>Объяснять сложные тексты простыми словами&nbsp;— то, в&nbsp;чём нейросети хороши.</p>
+                    </fieldset>
+                    <fieldset class="question" hidden>
+                        <legend class="question__title" tabindex="-1">Как&nbsp;защитить семью от&nbsp;подделки голоса?</legend>
+                        <div class="question__options">
+                            <button class="option" type="button">Не&nbsp;отвечать на&nbsp;звонки</button>
+                            <button class="option" type="button" data-correct>Договориться о&nbsp;кодовом слове</button>
+                            <button class="option" type="button">Сменить номер</button>
+                        </div>
+                        <p class="question__note" hidden>Кодовое слово знаете только вы, и&nbsp;нейросеть его не&nbsp;узнает.</p>
+                    </fieldset>
+                    <fieldset class="question" hidden>
+                        <legend class="question__title" tabindex="-1">Письмо без&nbsp;ошибок, вежливое, но&nbsp;с&nbsp;просьбой срочно перейти по&nbsp;ссылке. Это…</legend>
+                        <div class="question__options">
+                            <button class="option" type="button">Точно от&nbsp;банка</button>
+                            <button class="option" type="button" data-correct>Повод насторожиться</button>
+                            <button class="option" type="button">Безопасно, ошибок&nbsp;же нет</button>
+                        </div>
+                        <p class="question__note" hidden>Нейросети пишут гладко, поэтому грамотность больше не&nbsp;признак честности. Тревожный знак&nbsp;— срочность.</p>
+                    </fieldset>
+                    <button class="button" type="button" data-quiz-next hidden>Дальше</button>
+                    <div class="test__result" data-quiz-result hidden aria-live="polite">
+                        <p>Правильных ответов: <b data-quiz-score>0</b> из&nbsp;8</p>
+                        <h2 data-quiz-level tabindex="-1"></h2>
+                        <p data-quiz-text></p>
+                        <div class="hero__actions">
+                            <button class="button button--light" type="button" data-quiz-restart>Пройти ещё раз</button>
+                            <a class="button" href="./glossary.html">Открыть словарь</a>
+                        </div>
+                    </div>
+                    <ul data-quiz-levels hidden>
+                        <li data-min="7" data-title="Вас не проведёшь">Вы отличаете машину и&nbsp;мошенника от&nbsp;человека. Расскажите о&nbsp;квизе родителям.</li>
+                        <li data-min="4" data-title="Внимательный, но не неуязвимый">Главные ловушки вы видите. Статья «Голос мамы может быть подделкой» поможет закрыть остальное.</li>
+                        <li data-min="0" data-title="Самое время разобраться">Подделки стали очень убедительными. Начните со&nbsp;статей устава в&nbsp;рубрике «Нейросети».</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="quizzes" aria-labelledby="quizzes-title">
+                <div class="section-head">
+                    <h2 id="quizzes-title">Другие квизы</h2>
+                </div>
+                <div class="quizzes__grid">
+                    <a class="quiz quiz--red" href="./quiz-grandchild.html">
+                        <img class="star" src="./images/ustav/star-light.svg" width="48" height="48" alt="" />
+                        <h3>Поймёте&nbsp;ли вы внука?</h3>
+                        <p>Десять фраз из&nbsp;переписки младших. Угадайте, что&nbsp;они значат на&nbsp;самом деле.</p>
+                        <span class="quiz__go">Пройти квиз</span>
+                    </a>
+                    <a class="quiz quiz--outline" href="./quiz-grandma.html">
+                        <img class="star" src="./images/ustav/star.svg" width="48" height="48" alt="" />
+                        <h3>Поймёте&nbsp;ли вы бабушку?</h3>
+                        <p>Обратная сторона: фразы и&nbsp;привычки, которые младшие понимают неправильно.</p>
+                        <span class="quiz__go">Пройти квиз</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="subscribe" id="subscribe" aria-labelledby="subscribe-title">
+                <h2 id="subscribe-title">Новая статья устава раз в&nbsp;неделю</h2>
+                <form id="my-form" class="subscribe__form">
+                    <label class="field">
+                        <span class="visually-hidden">Как&nbsp;к&nbsp;вам обращаться</span>
+                        <input type="text" name="name" placeholder="Как к вам обращаться" autocomplete="given-name" required data-fs-field />
+                        <span class="field__error" data-fs-error="name"></span>
+                    </label>
+                    <label class="field">
+                        <span class="visually-hidden">Почта</span>
+                        <input type="email" name="email" placeholder="Почта" autocomplete="email" required data-fs-field />
+                        <span class="field__error" data-fs-error="email"></span>
+                    </label>
+                    <button class="button button--light" type="submit" data-fs-submit-btn>Подписаться</button>
+                </form>
+                <p class="subscribe__note">Одно письмо в&nbsp;неделю, без&nbsp;спама. Отписаться можно в&nbsp;один клик.</p>
+                <p class="subscribe__status" data-fs-success>Готово! Первое письмо придёт в&nbsp;ближайший понедельник.</p>
+                <p class="subscribe__status" data-fs-error>Не&nbsp;получилось отправить. Попробуйте ещё раз.</p>
+            </section>
+        </main>
+
+        <div class="band" aria-hidden="true"></div>
+        <footer class="footer">
+            <div class="footer__top">
+                <ul class="footer__menu">
+                    <li><a href="./index.html">Главная</a></li>
+                    <li><a href="./articles.html">Статьи</a></li>
+                    <li><a href="./glossary.html">Словарь</a></li>
+                    <li><a href="./about.html">Об Уставе</a></li>
+                </ul>
+                <div class="footer__contacts">
+                    <p>Написать нам</p>
+                    <a href="mailto:packfordesigners@gmail.com">packfordesigners@gmail.com</a>
+                </div>
+            </div>
+            <p class="footer__wordmark" aria-hidden="true">Уставъ</p>
+            <p class="footer__copy">© 2026 Уставъ · <a href="#top">Наверх</a></p>
+        </footer>
+        <script>
+            window.formspree =
+                window.formspree ||
+                function () {
+                    (formspree.q = formspree.q || []).push(arguments)
+                }
+            formspree('initForm', {
+                formElement: '#my-form',
+                formId: 'meaezwjq'
+            })
+        </script>
+        <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    </body>
+</html>
