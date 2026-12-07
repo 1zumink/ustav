@@ -13,8 +13,8 @@
 
 .S_GuideCover {
     padding-bottom: clamp(32px, 5vw, 72px);
-    background: var(--red);
-    color: var(--beige);
+    background: var(--beige);
+    color: var(--red);
 }
 
 .O_GuideNav {
@@ -119,7 +119,7 @@
 }
 
 #atoms {
-    background: var(--beige-deep);
+    background: var(--red-deep);
 }
 
 .W_AtomSamples {
@@ -159,7 +159,7 @@
 }
 
 #wrappers {
-    background: var(--beige-deep);
+    background: var(--red-deep);
 }
 
 .P_Styleguide .S_Subscribe h2 {
@@ -170,16 +170,16 @@
     width: 100%;
 }
 
-.P_Styleguide :is(.S_GuideCover, .S_Subscribe, .O_GuideFooter) :focus-visible {
-    outline-color: var(--beige);
+.P_Styleguide :is(.S_GuideCover, .O_GuideFooter) {
+    --focus-ring: var(--red);
 }
 
 .O_GuideFooter {
     display: grid;
     gap: 16px;
     padding-block: 32px;
-    background: var(--red);
-    color: var(--beige);
+    background: var(--beige);
+    color: var(--red);
 }
 
 .O_GuideFooter p {
