@@ -1,7 +1,7 @@
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
 
 // Мобильное меню
-const toggle = document.querySelector('.nav__toggle')
+const toggle = document.querySelector('[aria-controls="nav-links"]')
 const links = document.getElementById('nav-links')
 
 if (toggle && links) {
@@ -20,7 +20,7 @@ if (toggle && links) {
 }
 
 // Появление карточек и строк при прокрутке
-const revealTargets = document.querySelectorAll('.card, .rubrics__list li, .dictionary details, .quiz, .tile')
+const revealTargets = document.querySelectorAll('.card, .M_ArticleCard, .rubrics__list li, .M_RubricRow, .dictionary details, .M_DictionaryEntry, .quiz, .M_QuizCard, .tile')
 
 if ('IntersectionObserver' in window && !reduced) {
     const observer = new IntersectionObserver(
@@ -41,7 +41,7 @@ if ('IntersectionObserver' in window && !reduced) {
 }
 
 // Вордмарк «Уставъ» растягивается ровно на ширину колонки при любом шрифте
-const wordmarks = document.querySelectorAll('.hero__wordmark, .footer__wordmark')
+const wordmarks = document.querySelectorAll('.hero__wordmark, .A_HeroWordmark, .footer__wordmark, .A_FooterWordmark')
 
 function fitWordmarks() {
     wordmarks.forEach((el) => {

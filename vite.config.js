@@ -11,6 +11,10 @@ const pages = {
     file: 'index.html',
     chunks: ['/scripts/ustav.js']
   },
+  styleguide: {
+    file: 'styleguide.html',
+    chunks: ['/scripts/styleguide.js']
+  },
   articles: {
     file: 'articles.html',
     chunks: ['/scripts/ustav.js']

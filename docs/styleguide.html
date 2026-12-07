@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#A4332D" />
+        <meta name="description" content="Палитра, типографика и компоненты медиа «Уставъ»." />
+        <title>Стайлгайд · Уставъ</title>
+        <link rel="icon" type="image/svg+xml" href="/ustav/assets/star-HloTDiJh.svg" />
+      <script type="module" crossorigin src="/ustav/assets/styleguide-CK3OjUL2.js"></script>
+      <link rel="modulepreload" crossorigin href="/ustav/assets/ustav-DwccxEeb.js">
+      <link rel="stylesheet" crossorigin href="/ustav/assets/ustav-9whkHcpc.css">
+      <link rel="stylesheet" crossorigin href="/ustav/assets/styleguide-B4F1G2Yc.css">
+    </head>
+    <body class="P_Styleguide">
+        <a class="A_SkipLink" href="#main">К содержанию</a>
+        <header class="S_GuideCover">
+            <nav class="O_GuideNav" aria-label="Навигация стайлгайда">
+                <a class="M_Brand" href="./index.html" aria-label="Уставъ, на главную">
+                    <img class="A_BrandStar" src="/ustav/assets/star-HloTDiJh.svg" width="48" height="48" alt="" />
+                    <span>Уставъ</span>
+                </a>
+                <ul>
+                    <li><a href="#foundations">Основы</a></li>
+                    <li><a href="#atoms">Атомы</a></li>
+                    <li><a href="#molecules">Молекулы</a></li>
+                    <li><a href="#wrappers">Обёртки</a></li>
+                    <li><a href="#organisms">Организмы</a></li>
+                </ul>
+            </nav>
+            <h1>Стайлгайд</h1>
+            <p>Палитра, типографика и рабочие компоненты медиа «Уставъ».</p>
+        </header>
+
+        <main id="main">
+            <section class="S_GuideSection" id="foundations" aria-labelledby="foundations-title">
+                <h2 id="foundations-title">Основы</h2>
+                <div class="W_GuideFoundations">
+                    <section aria-labelledby="palette-title">
+                        <h3 id="palette-title">Палитра</h3>
+                        <ul class="W_Swatches">
+                            <li style="--swatch: var(--beige); --ink: var(--red)"><span>Бежевый</span><code>#E8D8B7</code></li>
+                            <li style="--swatch: var(--red)"><span>Киноварь</span><code>#A4332D</code></li>
+                            <li style="--swatch: var(--navy)"><span>Тёмно-синий</span><code>#0D2555</code></li>
+                            <li style="--swatch: var(--green)"><span>Зелёный</span><code>#148A41</code></li>
+                            <li style="--swatch: var(--sky); --ink: var(--navy)"><span>Голубой</span><code>#B5D4E4</code></li>
+                            <li style="--swatch: var(--black)"><span>Чёрный</span><code>#1C1C1C</code></li>
+                        </ul>
+                    </section>
+                    <section class="W_TypeSpecimens" aria-labelledby="typography-title">
+                        <h3 id="typography-title">Типографика</h3>
+                        <div>
+                            <p class="A_DisplaySpecimen" aria-hidden="true">Уставъ</p>
+                            <p>NAMU 1930 · заголовки и кнопки</p>
+                        </div>
+                        <div>
+                            <p class="A_BodySpecimen">Одно слово, два смысла</p>
+                            <p>NAMU 1850 · основной текст и подписи</p>
+                        </div>
+                    </section>
+                </div>
+            </section>
+
+            <section class="S_GuideSection" id="atoms" aria-labelledby="atoms-title">
+                <h2 id="atoms-title">Атомы</h2>
+                <p>Самостоятельные элементы интерфейса. Наведите курсор или перейдите к элементам клавишей Tab, чтобы увидеть состояния.</p>
+                <div class="W_AtomSamples">
+                    <div class="M_Specimen">
+                        <button class="A_Button" type="button" data-copy-class="A_Button" aria-label="Скопировать класс A_Button">Читать свежее</button>
+                        <code>A_Button</code>
+                    </div>
+                    <div class="M_Specimen">
+                        <button class="A_Button A_Button--outline" type="button" data-copy-class="A_Button A_Button--outline" aria-label="Скопировать классы контурной кнопки">Подписаться</button>
+                        <code>A_Button--outline</code>
+                    </div>
+                    <div class="M_Specimen">
+                        <a class="A_ArrowLink" href="./articles.html">Все статьи</a>
+                        <code>A_ArrowLink</code>
+                    </div>
+                    <div class="M_Specimen">
+                        <img class="A_BrandStar" src="/ustav/assets/star-HloTDiJh.svg" width="48" height="48" alt="Звезда Устава" />
+                        <code>A_BrandStar</code>
+                    </div>
+                </div>
+                <p class="A_GuideHint">Кнопки в этом разделе копируют свои CSS-классы.</p>
+                <p class="A_GuideStatus" role="status" data-copy-status></p>
+            </section>
+
+            <section class="S_GuideSection" id="molecules" aria-labelledby="molecules-title">
+                <h2 id="molecules-title">Молекулы</h2>
+                <p>Элементы с общей задачей. Например, группа действий ведёт к статьям или подписке, а карточка открывает один материал.</p>
+                <div class="W_MoleculeSamples">
+                    <div class="M_Specimen">
+                        <div class="M_ActionGroup">
+                            <a class="A_Button" href="./index.html#articles">Читать свежее</a>
+                            <a class="A_Button A_Button--outline" href="./index.html#subscribe">Подписаться</a>
+                        </div>
+                        <code>M_ActionGroup</code>
+                        <div class="S_Dictionary">
+                            <details class="M_DictionaryEntry" open>
+                                <summary>«Ок»</summary>
+                                <div class="W_DictionarySides">
+                                    <p><b>Как слышат старшие</b>Обиделся и отвечает сухо.</p>
+                                    <p><b>Что имеют в виду младшие</b>Правда всё хорошо, просто коротко.</p>
+                                </div>
+                            </details>
+                        </div>
+                        <code>M_DictionaryEntry</code>
+                    </div>
+                    <div class="M_Specimen">
+                        <a class="M_ArticleCard" href="./article-calls.html">
+                            <span class="A_Collage"><img src="/ustav/assets/card-calls-Bv1Y2C5L.jpg" width="900" height="900" alt="" loading="lazy" /></span>
+                            <span class="A_ArticleMeta">Статья 1 · Связь · 6 мин</span>
+                            <h3>Почему внуки не берут трубку</h3>
+                        </a>
+                        <code>M_ArticleCard</code>
+                    </div>
+                </div>
+            </section>
+
+            <section class="S_GuideSection" id="wrappers" aria-labelledby="wrappers-title">
+                <h2 id="wrappers-title">Обёртки</h2>
+                <p>Контейнер задаёт колонки и интервалы. Внутри сетки квизов у каждой карточки свой заголовок, ссылка и вариант оформления.</p>
+                <div class="W_QuizGrid">
+                    <a class="M_QuizCard M_QuizCard--red" href="./quiz-grandchild.html">
+                        <img class="A_BrandStar" src="/ustav/assets/star-light-CZfmDOEO.svg" width="48" height="48" alt="" />
+                        <h3>Поймёте ли вы внука?</h3>
+                        <p>Десять фраз из переписки младших.</p>
+                        <span class="A_QuizAction">Пройти квиз</span>
+                    </a>
+                    <a class="M_QuizCard M_QuizCard--outline" href="./quiz-grandma.html">
+                        <img class="A_BrandStar" src="/ustav/assets/star-HloTDiJh.svg" width="48" height="48" alt="" />
+                        <h3>Поймёте ли вы бабушку?</h3>
+                        <p>Фразы и привычки, которые младшие понимают неправильно.</p>
+                        <span class="A_QuizAction">Пройти квиз</span>
+                    </a>
+                    <a class="M_QuizCard M_QuizCard--navy" href="./quiz-ai.html">
+                        <img class="A_BrandStar" src="/ustav/assets/star-light-CZfmDOEO.svg" width="48" height="48" alt="" />
+                        <h3>Отличите ли вы нейросеть?</h3>
+                        <p>Восемь ситуаций из жизни.</p>
+                        <span class="A_QuizAction">Пройти квиз</span>
+                    </a>
+                </div>
+                <code>W_QuizGrid → M_QuizCard</code>
+            </section>
+
+            <section class="S_GuideSection S_Subscribe" id="organisms" aria-labelledby="organisms-title">
+                <h2 id="organisms-title">Организмы</h2>
+                <p>Форма подписки объединяет поля и кнопку в один сценарий.</p>
+                <form class="O_SubscribeForm" data-demo-form>
+                    <label class="M_FormField">
+                        <span class="visually-hidden">Имя</span>
+                        <input type="text" placeholder="Как к вам обращаться" autocomplete="given-name" required />
+                    </label>
+                    <label class="M_FormField">
+                        <span class="visually-hidden">Почта</span>
+                        <input type="email" placeholder="Почта" autocomplete="email" required />
+                    </label>
+                    <button class="A_Button A_Button--light" type="submit" disabled>Подписаться</button>
+                </form>
+                <p class="A_GuideStatus" role="status" data-form-status>Демонстрация формы. Данные не отправляются.</p>
+                <code>O_SubscribeForm → M_FormField + A_Button</code>
+            </section>
+        </main>
+
+        <footer class="O_GuideFooter">
+            <p aria-hidden="true">Уставъ</p>
+            <a href="./index.html">На главную</a>
+        </footer>
+    </body>
+</html>

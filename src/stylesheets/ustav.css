@@ -121,7 +121,7 @@ a {
     outline-offset: 3px;
 }
 
-.star {
+:is(.star, .A_BrandStar) {
     width: var(--star);
     height: var(--star);
     flex: none;
@@ -136,7 +136,7 @@ a {
     white-space: nowrap;
 }
 
-.skip {
+:is(.skip, .A_SkipLink) {
     position: absolute;
     left: var(--margin);
     top: -100px;
@@ -146,13 +146,15 @@ a {
     color: var(--beige);
 }
 
-.skip:focus {
+:is(.skip, .A_SkipLink):focus {
     top: 12px;
 }
 
+/* Общие компоненты принимают имена UDF и классы внутренних страниц. */
+
 /* кнопки и ссылки */
 
-.button {
+:is(.button, .A_Button) {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -167,35 +169,35 @@ a {
     transition: background-color 200ms, color 200ms, transform 200ms var(--ease);
 }
 
-.button:hover {
+:is(.button, .A_Button):hover {
     background: var(--red-deep);
 }
 
-.button:active {
+:is(.button, .A_Button):active {
     transform: translateY(1px);
 }
 
-.button--ghost {
+:is(.button--ghost, .A_Button--outline) {
     background: transparent;
     color: var(--red);
     box-shadow: inset 0 0 0 2px var(--red);
 }
 
-.button--ghost:hover {
+:is(.button--ghost, .A_Button--outline):hover {
     background: var(--red);
     color: var(--beige);
 }
 
-.button--light {
+:is(.button--light, .A_Button--light) {
     background: var(--beige);
     color: var(--red);
 }
 
-.button--light:hover {
+:is(.button--light, .A_Button--light):hover {
     background: var(--beige-deep);
 }
 
-.link-arrow {
+:is(.link-arrow, .A_ArrowLink) {
     display: inline-flex;
     gap: 12px;
     align-items: center;
@@ -204,18 +206,18 @@ a {
     text-decoration: none;
 }
 
-.link-arrow::after {
+:is(.link-arrow, .A_ArrowLink)::after {
     content: '⟶';
     transition: transform 200ms var(--ease);
 }
 
-.link-arrow:hover::after {
+:is(.link-arrow, .A_ArrowLink):hover::after {
     transform: translateX(6px);
 }
 
 /* навигация */
 
-.nav {
+:is(.nav, .O_MainNav) {
     position: relative;
     z-index: 3;
     display: flex;
@@ -225,7 +227,7 @@ a {
     padding: 20px var(--margin);
 }
 
-.nav__logo {
+:is(.nav__logo, .M_Brand) {
     display: inline-flex;
     align-items: center;
     gap: 12px;
@@ -234,24 +236,24 @@ a {
     text-decoration: none;
 }
 
-.nav__links {
+:is(.nav__links, .M_NavLinks) {
     display: flex;
     gap: clamp(16px, 2.4vw, 40px);
     font-size: 20px;
 }
 
-.nav__links a {
+:is(.nav__links, .M_NavLinks) a {
     text-decoration: none;
     background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat;
     transition: background-size 250ms var(--ease);
 }
 
-.nav__links a:hover,
-.nav__links a[aria-current='page'] {
+:is(.nav__links, .M_NavLinks) a:hover,
+:is(.nav__links, .M_NavLinks) a[aria-current='page'] {
     background-size: 100% 2px;
 }
 
-.nav__toggle {
+:is(.nav__toggle, .A_MenuToggle) {
     display: none;
     min-height: 44px;
     padding: 0 18px;
@@ -264,11 +266,11 @@ a {
 
 /* первый экран */
 
-.hero {
+:is(.hero, .S_Hero) {
     padding-bottom: var(--section);
 }
 
-.hero__wordmark {
+:is(.hero__wordmark, .A_HeroWordmark) {
     padding: 0 var(--margin);
     font-size: var(--size-wordmark);
     line-height: 0.82;
@@ -277,7 +279,7 @@ a {
     white-space: nowrap;
 }
 
-.hero__grid {
+:is(.hero__grid, .W_HeroGrid) {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     gap: var(--gap);
@@ -285,46 +287,46 @@ a {
     align-items: end;
 }
 
-.hero__text {
+:is(.hero__text, .W_HeroText) {
     grid-column: 1 / 7;
     display: grid;
     gap: clamp(24px, 3vw, 48px);
 }
 
-.hero__lead {
+:is(.hero__lead, .A_HeroLead) {
     font-family: var(--font-head);
     font-size: var(--size-lead);
     line-height: 0.95;
 }
 
-.hero__about {
+:is(.hero__about, .A_HeroDescription) {
     max-width: 30ch;
     font-size: clamp(18px, 1.5vw, 24px);
 }
 
-.hero__about s {
+:is(.hero__about, .A_HeroDescription) s {
     display: block;
     opacity: 0.55;
     text-decoration-thickness: 2px;
 }
 
-.hero__actions {
+:is(.hero__actions, .M_ActionGroup) {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
 }
 
-.hero__picture {
+:is(.hero__picture, .M_HeroIllustration) {
     position: relative;
     grid-column: 8 / 13;
 }
 
-.hero__picture .collage {
+:is(.hero__picture, .M_HeroIllustration) :is(.collage, .A_Collage) {
     aspect-ratio: 4 / 5;
 }
 
 /* окно из композиционной схемы: беж в углу красного квадрата */
-.hero__window {
+:is(.hero__window, .W_StarWindow) {
     position: absolute;
     right: 0;
     bottom: 0;
@@ -337,7 +339,7 @@ a {
 
 /* коллажи: пока файла нет, виден плейсхолдер с подписью */
 
-.collage {
+:is(.collage, .A_Collage) {
     position: relative;
     display: block;
     overflow: hidden;
@@ -345,15 +347,15 @@ a {
     background-image: repeating-linear-gradient(45deg, rgb(232 216 183 / 0.14) 0 2px, transparent 2px 14px);
 }
 
-.collage--deep {
+:is(.collage--deep, .A_Collage--deep) {
     background-color: var(--red-deep);
 }
 
-.collage--navy {
+:is(.collage--navy, .A_Collage--navy) {
     background-color: var(--navy);
 }
 
-.collage::before {
+:is(.collage, .A_Collage)::before {
     content: attr(data-label);
     position: absolute;
     left: 16px;
@@ -363,7 +365,7 @@ a {
     opacity: 0.85;
 }
 
-.collage img {
+:is(.collage, .A_Collage) img {
     position: relative;
     width: 100%;
     height: 100%;
@@ -377,7 +379,7 @@ main > section {
     padding: var(--section) var(--margin);
 }
 
-.section-head {
+:is(.section-head, .M_SectionHeading) {
     display: flex;
     flex-wrap: wrap;
     align-items: end;
@@ -386,87 +388,87 @@ main > section {
     margin-bottom: clamp(32px, 4vw, 64px);
 }
 
-.section-head__note {
+:is(.section-head__note, .A_SectionNote) {
     max-width: 28ch;
     font-size: clamp(18px, 1.5vw, 24px);
 }
 
 /* статьи */
 
-.articles {
+:is(.articles, .S_LatestArticles) {
     border-top: 2px solid var(--red);
 }
 
-.articles__grid {
+:is(.articles__grid, .W_ArticleGrid) {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: clamp(32px, 3vw, 48px) var(--gap);
 }
 
-.card {
+:is(.card, .M_ArticleCard) {
     display: grid;
     align-content: start;
     gap: 14px;
     text-decoration: none;
 }
 
-.card .collage {
+:is(.card, .M_ArticleCard) :is(.collage, .A_Collage) {
     aspect-ratio: 4 / 3;
     margin-bottom: 6px;
 }
 
-.card:hover .collage img {
+:is(.card, .M_ArticleCard):hover :is(.collage, .A_Collage) img {
     transform: scale(1.04);
 }
 
-.card:hover h3 {
+:is(.card, .M_ArticleCard):hover h3 {
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 0.12em;
 }
 
-.card__meta {
+:is(.card__meta, .A_ArticleMeta) {
     font-size: var(--size-small);
     opacity: 0.75;
 }
 
-.card p {
+:is(.card, .M_ArticleCard) p {
     max-width: 46ch;
 }
 
-.card--big {
+:is(.card--big, .M_ArticleCard--featured) {
     grid-column: 1 / -1;
     grid-template-columns: 7fr 5fr;
     grid-template-rows: auto auto 1fr;
     column-gap: var(--gap);
 }
 
-.card--big .collage {
+:is(.card--big, .M_ArticleCard--featured) :is(.collage, .A_Collage) {
     grid-row: 1 / 4;
     aspect-ratio: 16 / 10;
     margin: 0;
 }
 
-.card--big .card__meta {
+:is(.card--big, .M_ArticleCard--featured) :is(.card__meta, .A_ArticleMeta) {
     align-self: start;
 }
 
-.card--big h3 {
+:is(.card--big, .M_ArticleCard--featured) h3 {
     font-size: clamp(36px, 4.6vw, 80px);
 }
 
 /* рубрики */
 
-.rubrics {
+:is(.rubrics, .S_Rubrics) {
     background: var(--red);
     color: var(--beige);
 }
 
-.rubrics__list {
+:is(.rubrics__list, .W_RubricList) {
     border-top: 2px solid var(--beige);
 }
 
-.rubrics__list a {
+:is(.rubrics__list, .W_RubricList) a {
     display: grid;
     grid-template-columns: clamp(64px, 9vw, 160px) 1fr 1.3fr;
     gap: var(--gap);
@@ -477,41 +479,41 @@ main > section {
     transition: background-color 200ms, padding 300ms var(--ease);
 }
 
-.rubrics__list a:hover {
+:is(.rubrics__list, .W_RubricList) a:hover {
     background: var(--red-deep);
     padding-left: 16px;
 }
 
-.rubrics__num,
-.rubrics__name {
+:is(.rubrics__num, .A_RubricNumber),
+:is(.rubrics__name, .A_RubricName) {
     font-family: var(--font-head);
     line-height: 0.9;
 }
 
-.rubrics__num {
+:is(.rubrics__num, .A_RubricNumber) {
     font-size: clamp(48px, 7vw, 120px);
 }
 
-.rubrics__name {
+:is(.rubrics__name, .A_RubricName) {
     font-size: clamp(32px, 4vw, 64px);
 }
 
-.rubrics__desc {
+:is(.rubrics__desc, .A_RubricDescription) {
     font-size: clamp(17px, 1.4vw, 22px);
 }
 
 /* словарь */
 
-.dictionary__list {
+:is(.dictionary__list, .W_DictionaryList) {
     border-top: 2px solid var(--red);
     margin-bottom: 40px;
 }
 
-.dictionary details {
+:is(.dictionary, .S_Dictionary) details {
     border-bottom: 2px solid var(--red);
 }
 
-.dictionary summary {
+:is(.dictionary, .S_Dictionary) summary {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -524,21 +526,21 @@ main > section {
     list-style: none;
 }
 
-.dictionary summary::-webkit-details-marker {
+:is(.dictionary, .S_Dictionary) summary::-webkit-details-marker {
     display: none;
 }
 
-.dictionary summary::after {
+:is(.dictionary, .S_Dictionary) summary::after {
     content: '+';
     flex: none;
     transition: transform 250ms var(--ease);
 }
 
-.dictionary details[open] summary::after {
+:is(.dictionary, .S_Dictionary) details[open] summary::after {
     transform: rotate(45deg);
 }
 
-.dictionary__sides,
+:is(.dictionary__sides, .W_DictionarySides),
 .sides {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -546,7 +548,7 @@ main > section {
     padding-bottom: 28px;
 }
 
-.dictionary__sides p,
+:is(.dictionary__sides, .W_DictionarySides) p,
 .sides p {
     padding: 20px 24px;
     background: var(--red);
@@ -554,13 +556,13 @@ main > section {
     font-size: clamp(18px, 1.5vw, 22px);
 }
 
-.dictionary__sides p + p,
+:is(.dictionary__sides, .W_DictionarySides) p + p,
 .sides p + p {
     background: var(--beige-deep);
     color: var(--red);
 }
 
-.dictionary__sides b,
+:is(.dictionary__sides, .W_DictionarySides) b,
 .sides b {
     display: block;
     margin-bottom: 8px;
@@ -572,17 +574,17 @@ main > section {
 
 /* квизы */
 
-.quizzes {
+:is(.quizzes, .S_Quizzes) {
     border-top: 2px solid var(--red);
 }
 
-.quizzes__grid {
+:is(.quizzes__grid, .W_QuizGrid) {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--gap);
 }
 
-.quiz {
+:is(.quiz, .M_QuizCard) {
     display: grid;
     grid-template-rows: auto 1fr auto auto;
     gap: 20px;
@@ -594,60 +596,60 @@ main > section {
     transition: transform 300ms var(--ease);
 }
 
-.quiz--outline {
+:is(.quiz--outline, .M_QuizCard--outline) {
     background: transparent;
     color: var(--red);
     box-shadow: inset 0 0 0 2px var(--red);
 }
 
-.quiz--navy {
+:is(.quiz--navy, .M_QuizCard--navy) {
     background: var(--navy);
 }
 
-.quiz h3 {
+:is(.quiz, .M_QuizCard) h3 {
     align-self: end;
     font-size: clamp(32px, 3.2vw, 56px);
 }
 
-.quiz__go {
+:is(.quiz__go, .A_QuizAction) {
     font-family: var(--font-head);
     font-size: 20px;
 }
 
-.quiz__go::after {
+:is(.quiz__go, .A_QuizAction)::after {
     content: ' ⟶';
 }
 
-.quiz:hover {
+:is(.quiz, .M_QuizCard):hover {
     transform: translateY(-6px);
 }
 
 /* рассылка */
 
-.subscribe {
+:is(.subscribe, .S_Subscribe) {
     display: grid;
     gap: 28px;
     background: var(--navy);
     color: var(--beige);
 }
 
-.subscribe h2 {
+:is(.subscribe, .S_Subscribe) h2 {
     max-width: 14ch;
 }
 
-.subscribe__form {
+:is(.subscribe__form, .O_SubscribeForm) {
     display: grid;
     grid-template-columns: 1fr 1fr auto;
     gap: 12px;
     max-width: 1100px;
 }
 
-.field {
+:is(.field, .M_FormField) {
     display: grid;
     gap: 6px;
 }
 
-.field input {
+:is(.field, .M_FormField) input {
     min-height: 60px;
     padding: 0 20px;
     border: 2px solid var(--beige);
@@ -656,32 +658,32 @@ main > section {
     font: var(--size-body) var(--font-text);
 }
 
-.field input::placeholder {
+:is(.field, .M_FormField) input::placeholder {
     color: rgb(232 216 183 / 0.7);
 }
 
-.field__error:empty {
+:is(.field__error, .A_FieldError):empty {
     display: none;
 }
 
-.subscribe__note {
+:is(.subscribe__note, .A_SubscribeNote) {
     max-width: 48ch;
     opacity: 0.85;
 }
 
-.subscribe__status {
+:is(.subscribe__status, .A_SubscribeStatus) {
     font-size: 16px;
 }
 
 /* подвал */
 
-.footer {
+:is(.footer, .O_Footer) {
     padding: clamp(48px, 5vw, 80px) var(--margin) 24px;
     background: var(--red);
     color: var(--beige);
 }
 
-.footer__top {
+:is(.footer__top, .W_FooterTop) {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -689,35 +691,35 @@ main > section {
     margin-bottom: clamp(40px, 6vw, 96px);
 }
 
-.footer__menu {
+:is(.footer__menu, .M_FooterMenu) {
     display: grid;
     gap: 8px;
     font-family: var(--font-head);
     font-size: clamp(24px, 2.4vw, 36px);
 }
 
-.footer__menu a,
-.footer__contacts a {
+:is(.footer__menu, .M_FooterMenu) a,
+:is(.footer__contacts, .M_FooterContacts) a {
     text-decoration: none;
 }
 
-.footer__menu a:hover,
-.footer__contacts a:hover {
+:is(.footer__menu, .M_FooterMenu) a:hover,
+:is(.footer__contacts, .M_FooterContacts) a:hover {
     text-decoration: underline;
 }
 
-.footer__contacts {
+:is(.footer__contacts, .M_FooterContacts) {
     display: grid;
     gap: 8px;
     align-content: start;
     font-size: 20px;
 }
 
-.footer__contacts p {
+:is(.footer__contacts, .M_FooterContacts) p {
     opacity: 0.75;
 }
 
-.footer__wordmark {
+:is(.footer__wordmark, .A_FooterWordmark) {
     font-family: var(--font-head);
     font-size: var(--size-wordmark);
     line-height: 0.8;
@@ -726,7 +728,7 @@ main > section {
     white-space: nowrap;
 }
 
-.footer__copy {
+:is(.footer__copy, .M_FooterCopyright) {
     margin-top: 24px;
     font-size: var(--size-small);
     opacity: 0.75;
@@ -738,7 +740,7 @@ main > section {
 
 /* изразцовый бордюр: фирменный паттерн полосой */
 
-.band {
+:is(.band, .A_PatternBand) {
     height: clamp(40px, 4vw, 60px);
     background: var(--black) url('../images/ustav/pattern.jpg') center / 520px auto repeat;
 }
@@ -811,11 +813,11 @@ main > section {
     grid-column: 9 / 13;
 }
 
-.page-head__picture .collage {
+.page-head__picture :is(.collage, .A_Collage) {
     aspect-ratio: 4 / 5;
 }
 
-.page-head__picture .hero__window {
+.page-head__picture :is(.hero__window, .W_StarWindow) {
     width: 30%;
 }
 
@@ -981,7 +983,7 @@ main > section {
     color: var(--beige);
 }
 
-.callout .star {
+.callout :is(.star, .A_BrandStar) {
     position: absolute;
     top: clamp(24px, 3vw, 48px);
     right: clamp(24px, 3vw, 48px);
@@ -1013,7 +1015,7 @@ main > section {
     background: var(--beige-deep);
 }
 
-.prompt .button {
+.prompt :is(.button, .A_Button) {
     justify-self: start;
 }
 
@@ -1135,7 +1137,7 @@ main > section {
     outline: none;
 }
 
-.test__result .hero__actions {
+.test__result :is(.hero__actions, .M_ActionGroup) {
     margin-top: 12px;
 }
 
@@ -1354,28 +1356,28 @@ main > section {
 /* планшет */
 
 @media (max-width: 1024px) {
-    .hero__text {
+    :is(.hero__text, .W_HeroText) {
         grid-column: 1 / 8;
     }
 
-    .hero__picture {
+    :is(.hero__picture, .M_HeroIllustration) {
         grid-column: 8 / 13;
     }
 
-    .articles__grid,
-    .quizzes__grid {
+    :is(.articles__grid, .W_ArticleGrid),
+    :is(.quizzes__grid, .W_QuizGrid) {
         grid-template-columns: 1fr 1fr;
     }
 
-    .card--big {
+    :is(.card--big, .M_ArticleCard--featured) {
         grid-template-columns: 1fr;
     }
 
-    .card--big .collage {
+    :is(.card--big, .M_ArticleCard--featured) :is(.collage, .A_Collage) {
         grid-row: auto;
     }
 
-    .quiz:last-child {
+    :is(.quiz, .M_QuizCard):last-child {
         grid-column: 1 / -1;
         min-height: 280px;
     }
@@ -1389,12 +1391,12 @@ main > section {
         --star: 40px;
     }
 
-    .nav__toggle {
+    :is(.nav__toggle, .A_MenuToggle) {
         display: inline-flex;
         align-items: center;
     }
 
-    .nav__links {
+    :is(.nav__links, .M_NavLinks) {
         position: absolute;
         top: 100%;
         left: 0;
@@ -1409,43 +1411,43 @@ main > section {
         font-size: 28px;
     }
 
-    .nav__links.is-open {
+    :is(.nav__links, .M_NavLinks).is-open {
         display: flex;
     }
 
-    .nav__links li {
+    :is(.nav__links, .M_NavLinks) li {
         padding: 10px 0;
     }
 
-    .hero__grid {
+    :is(.hero__grid, .W_HeroGrid) {
         grid-template-columns: 1fr;
     }
 
-    .hero__text,
-    .hero__picture {
+    :is(.hero__text, .W_HeroText),
+    :is(.hero__picture, .M_HeroIllustration) {
         grid-column: auto;
     }
 
-    .hero__picture {
+    :is(.hero__picture, .M_HeroIllustration) {
         order: -1;
     }
 
-    .articles__grid,
-    .quizzes__grid,
-    .dictionary__sides,
-    .subscribe__form {
+    :is(.articles__grid, .W_ArticleGrid),
+    :is(.quizzes__grid, .W_QuizGrid),
+    :is(.dictionary__sides, .W_DictionarySides),
+    :is(.subscribe__form, .O_SubscribeForm) {
         grid-template-columns: 1fr;
     }
 
-    .rubrics__list a {
+    :is(.rubrics__list, .W_RubricList) a {
         grid-template-columns: 56px 1fr;
     }
 
-    .rubrics__desc {
+    :is(.rubrics__desc, .A_RubricDescription) {
         grid-column: 2;
     }
 
-    .quiz {
+    :is(.quiz, .M_QuizCard) {
         min-height: 300px;
     }
 }
